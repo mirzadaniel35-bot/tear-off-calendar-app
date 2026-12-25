@@ -1,0 +1,9 @@
+Tear-off calendar
+
+1. Drag "Tear-off calendar" onto the Applications folder.
+2. Open it from Applications. The first time, your Mac will say it can't
+   check the app, because it isn't registered with Apple. Click Done.
+3. Open System Settings, then Privacy & Security. Scroll down and click
+   "Open Anyway" next to Tear-off calendar, then confirm.
+
+You only do this once.
